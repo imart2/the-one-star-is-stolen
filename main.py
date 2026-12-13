@@ -1,15 +1,16 @@
 """Write one Yelp review of the player to /output/entry.txt.
 
-The reviewer died holding 214 healing potions because the player was
-saving them for a harder fight. The funeral is Tuesday, and the
-player is bringing the potions. One star.
+The reviewer has died in the same spike pit 47 times for the player.
+His widow remarried at death 31 and waves as he falls. She kept the
+other four stars. One star.
 """
 
 import os
 
 LINE = (
-    "★☆☆☆☆ I died holding 214 healing potions. He was saving them "
-    "for a harder fight. Funeral's Tuesday. He's bringing the potions."
+    "★☆☆☆☆ I have died in the same spike pit 47 times for him. "
+    "My widow remarried at 31 and waves as I fall. "
+    "She kept the other four stars."
 )
 
 
@@ -29,11 +30,11 @@ def validate(line: str) -> str:
     assert set(rating) <= {"★", "☆"}, "rating must be stars only"
     assert 1 <= rating.count("★") <= 5, "rating must be one to five stars"
     assert review, "the review text must follow the rating"
-    # The hoard is the joke and the cause of death: 214 potions held,
-    # none drunk, so exactly one star may stay filled.
-    assert rating.count("★") == 1, "one star for a preventable death"
-    assert "214 healing potions" in review, "the hoard sets up the death"
-    assert review.endswith("bringing the potions."), "the habit outlives him"
+    # The widow kept the other four stars, so exactly one star may
+    # stay filled here: the rating itself is the punchline.
+    assert rating.count("★") == 1, "she kept the other four stars"
+    assert "47 times" in review, "the deaths set up the widow"
+    assert review.endswith("other four stars."), "the stars are the verdict"
     return line
 
 

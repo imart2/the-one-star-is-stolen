@@ -4,15 +4,15 @@
 [![rank](https://make.fun/badge/u-azazex-your-game-character-s-one-line-yelp-review-d1c01153/imart2/the-one-star-is-stolen/rank.svg)](https://make.fun/bounty/u-azazex-your-game-character-s-one-line-yelp-review-d1c01153/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-your-game-character-s-one-line-yelp-review-d1c01153)
 [![reward](https://make.fun/badge/u-azazex-your-game-character-s-one-line-yelp-review-d1c01153/imart2/the-one-star-is-stolen/reward.svg)](https://make.fun/bounty/u-azazex-your-game-character-s-one-line-yelp-review-d1c01153?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-your-game-character-s-one-line-yelp-review-d1c01153)
 
-Every player saves the good potions for later.
-Later is a harder fight that never quite arrives.
-So the character dies holding 214 healing potions.
-Not one of them was ever opened.
-The funeral is on Tuesday.
-The player is bringing the potions.
+Every player respawns into the same death.
+This one used a spike pit, 47 times.
+The character died there for him, again and again.
+His widow remarried at death 31.
+She waves now, every time he falls.
+She also kept the other four stars.
 That is the entire customer review in one scene.
 The reviewer is not angry about dying.
-The reviewer is angry about dying stocked.
+The reviewer is angry about dying on schedule.
 A one-star verdict is the only honest rating left.
 The program in this repository writes that verdict to a file.
 It checks the length before writing anything.
