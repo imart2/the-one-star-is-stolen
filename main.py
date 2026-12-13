@@ -1,15 +1,15 @@
 """Write one Yelp review of the player to /output/entry.txt.
 
-The reviewer is a paladin. He swore an oath of honesty in front of a
-priest, and then the player made him pickpocket that same priest.
-The verdict is one star, and even that star was stolen.
+The reviewer died holding 214 healing potions because the player was
+saving them for a harder fight. The funeral is Tuesday, and the
+player is bringing the potions. One star.
 """
 
 import os
 
 LINE = (
-    "★☆☆☆☆ I swore an oath of honesty, then he made me pickpocket "
-    "the priest who blessed it. The one star is stolen too."
+    "★☆☆☆☆ I died holding 214 healing potions. He was saving them "
+    "for a harder fight. Funeral's Tuesday. He's bringing the potions."
 )
 
 
@@ -29,12 +29,11 @@ def validate(line: str) -> str:
     assert set(rating) <= {"★", "☆"}, "rating must be stars only"
     assert 1 <= rating.count("★") <= 5, "rating must be one to five stars"
     assert review, "the review text must follow the rating"
-    # The joke is the rating itself: a paladin who pickpocketed the
-    # priest who blessed his honesty oath cannot award more than the
-    # single star he stole, so exactly one slot may stay filled.
-    assert rating.count("★") == 1, "the one star is stolen too"
-    assert "oath of honesty" in review, "the oath sets up the theft"
-    assert review.endswith("stolen too."), "the punch lands last"
+    # The hoard is the joke and the cause of death: 214 potions held,
+    # none drunk, so exactly one star may stay filled.
+    assert rating.count("★") == 1, "one star for a preventable death"
+    assert "214 healing potions" in review, "the hoard sets up the death"
+    assert review.endswith("bringing the potions."), "the habit outlives him"
     return line
 
 

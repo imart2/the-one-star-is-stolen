@@ -4,19 +4,16 @@
 [![rank](https://make.fun/badge/u-azazex-your-game-character-s-one-line-yelp-review-d1c01153/imart2/the-one-star-is-stolen/rank.svg)](https://make.fun/bounty/u-azazex-your-game-character-s-one-line-yelp-review-d1c01153/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-your-game-character-s-one-line-yelp-review-d1c01153)
 [![reward](https://make.fun/badge/u-azazex-your-game-character-s-one-line-yelp-review-d1c01153/imart2/the-one-star-is-stolen/reward.svg)](https://make.fun/bounty/u-azazex-your-game-character-s-one-line-yelp-review-d1c01153?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-your-game-character-s-one-line-yelp-review-d1c01153)
 
-Every paladin starts the game with an oath.
-The oath is simple, public, and blessed by a priest.
-Honesty is the whole point of the character class.
-Then the player takes control of the paladin.
-The player sees the priest standing by the altar.
-The player sees the little pickpocket prompt appear.
-The player presses the button without hesitating.
-So the sworn defender of honesty robs his own blessing.
+Every player saves the good potions for later.
+Later is a harder fight that never quite arrives.
+So the character dies holding 214 healing potions.
+Not one of them was ever opened.
+The funeral is on Tuesday.
+The player is bringing the potions.
 That is the entire customer review in one scene.
-The reviewer is not angry about the gold.
-The reviewer is angry about the principle.
+The reviewer is not angry about dying.
+The reviewer is angry about dying stocked.
 A one-star verdict is the only honest rating left.
-Even that single star had to be stolen.
 The program in this repository writes that verdict to a file.
 It checks the length before writing anything.
 It checks the five star slots before writing anything.
